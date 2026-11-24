@@ -1,0 +1,91 @@
+ETIQUETAS HTML MÁS COMUNES
+
+ESTRUCTURA
+<!DOCTYPE html>                  Define HTML5
+<html lang="es">                Página HTML
+<head>                          Información del documento
+<body>                          Contenido visible
+<title>Texto</title>            Título de la pestaña
+<meta charset="UTF-8">          Permite letras y símbolos españoles
+<meta name="viewport"...>       Diseño adaptable a móviles
+
+TEXTOS
+<h1>Texto</h1> ... <h6>         Títulos, de mayor a menor
+<p>Texto</p>                    Párrafo
+<br>                            Salto de línea
+<hr>                            Línea horizontal
+<strong>Texto</strong>          Texto importante en negrita
+<b>Texto</b>                    Texto en negrita
+<em>Texto</em>                  Texto enfatizado en cursiva
+<i>Texto</i>                    Texto en cursiva
+<u>Texto</u>                    Texto subrayado
+<s>Texto</s>                    Texto tachado
+<mark>Texto</mark>              Texto resaltado
+<small>Texto</small>            Texto pequeño
+
+ENLACES E IMÁGENES
+<a href="https://ejemplo.com">Texto</a>
+<a href="pagina.html">Página</a>
+<a href="#inicio">Ir a una sección</a>
+<img src="imagen.jpg" alt="Descripción" width="300">
+
+LISTAS
+<ul>
+    <li>Elemento</li>
+</ul>                           Lista sin orden
+
+<ol>
+    <li>Elemento</li>
+</ol>                           Lista numerada
+
+CONTENEDORES
+<div>Contenido</div>            Contenedor en bloque
+<span>Texto</span>              Contenedor dentro de una línea
+<header>...</header>            Cabecera
+<nav>...</nav>                  Menú de navegación
+<main>...</main>                Contenido principal
+<section>...</section>          Sección
+<article>...</article>          Artículo o contenido independiente
+<aside>...</aside>              Contenido lateral
+<footer>...</footer>            Pie de página
+
+TABLAS
+<table>
+    <tr>
+        <th>Encabezado</th>
+        <th>Encabezado</th>
+    </tr>
+    <tr>
+        <td>Dato</td>
+        <td>Dato</td>
+    </tr>
+</table>
+
+<caption>Texto</caption>        Título de tabla
+<thead>                         Cabecera de tabla
+<tbody>                         Cuerpo de tabla
+<tfoot>                         Pie de tabla
+
+FORMULARIOS
+<form action="archivo.php" method="post">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre">
+
+    <input type="email" placeholder="Correo">
+    <input type="password" placeholder="Contraseña">
+    <input type="number" min="0" max="100">
+    <input type="checkbox"> Opción
+    <input type="radio" name="grupo"> Opción
+    <input type="date">
+    <input type="file">
+
+    <textarea rows="4" cols="40">Texto</textarea>
+
+    <select>
+        <option value="1">Primera opción</option>
+        <option value="2">Segunda opción</option>
+    </select>
+
+    <button type="submit">Enviar</button>
+    <button type="reset">Borrar</button>
+</form>
