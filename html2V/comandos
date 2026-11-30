@@ -48,6 +48,8 @@ CONTENEDORES
 <article>...</article>          Artículo o contenido independiente
 <aside>...</aside>              Contenido lateral
 <footer>...</footer>            Pie de página
+<hr>                            Línea horizontal
+&copy;                          Símbolo de copyright ©
 
 TABLAS
 <table>
