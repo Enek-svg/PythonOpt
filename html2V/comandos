@@ -22,6 +22,7 @@ TEXTOS
 <s>Texto</s>                    Texto tachado
 <mark>Texto</mark>              Texto resaltado
 <small>Texto</small>            Texto pequeño
+<sub>Texto</sub>                Texto con subíndice
 
 ENLACES E IMÁGENES
 <a href="https://ejemplo.com">Texto</a>
