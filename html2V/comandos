@@ -70,25 +70,44 @@ TABLAS
 <tfoot>                         Pie de tabla
 
 FORMULARIOS
-<form action="archivo.php" method="post">
-    <label for="nombre">Nombre:</label>
-    <input type="text" id="nombre" name="nombre">
-
-    <input type="email" placeholder="Correo">
-    <input type="password" placeholder="Contraseña">
-    <input type="number" min="0" max="100">
-    <input type="checkbox"> Opción
-    <input type="radio" name="grupo"> Opción
-    <input type="date">
-    <input type="file">
-
-    <textarea rows="4" cols="40">Texto</textarea>
-
-    <select>
-        <option value="1">Primera opción</option>
-        <option value="2">Segunda opción</option>
+<form action="archivo.php" method="post">      Formulario: envía los datos a archivo.php
+    <label for="nombre">Nombre:</label>        Texto asociado al campo nombre
+    <input type="text" id="nombre" name="nombre">  Campo de texto
+    <input type="email" id="correo" name="email" placeholder="nombre@correo.com">  Campo de correo
+    <input type="password" placeholder="Contraseña">  Campo que oculta la contraseña
+    <input type="number" min="0" max="100">      Campo de números con límites
+    <input type="tel" id="telefono" name="telefono">  Campo para escribir un teléfono
+    <input type="checkbox"> Opción              Casilla para marcar o desmarcar
+    <input type="radio" name="grupo" value="correo" checked> Por correo  Opción marcada
+    <input type="radio" name="grupo" value="telefono"> Por teléfono  Otra opción del mismo grupo
+    <input type="date">                         Campo para elegir una fecha
+    <input type="file">                         Campo para elegir un archivo
+    <textarea id="mensaje" name="mensaje" rows="4" cols="40">Texto</textarea>  Texto largo
+    <select id="asunto" name="asunto">          Lista desplegable
+        <option value="1" selected>Primera opción</option>  Opción seleccionada al abrir
+        <option value="2">Segunda opción</option>  Otra opción
     </select>
-
-    <button type="submit">Enviar</button>
-    <button type="reset">Borrar</button>
+    <fieldset>                                  Agrupa opciones relacionadas y los encuadra
+        <legend>Pregunta para agrupar opciones</legend>  Título del grupo
+        <input type="radio" name="respuesta" value="si"> Sí
+        <input type="radio" name="respuesta" value="no"> No
+    </fieldset>
+    <button type="submit">Enviar</button>       Envía el formulario
+    <button type="reset">Borrar</button>        Devuelve los campos a sus valores iniciales
 </form>
+
+TABLA DE CAMPOS DEL FORMULARIO
+Campo                     Código                                             Para qué
+Texto                     <input type="text" name="nombre">                  Nombres, direcciones...
+Correo                    <input type="email" name="email">                  Comprueba que tenga formato de correo
+Contraseña                <input type="password" name="clave">               Oculta lo que se escribe
+Número                    <input type="number" name="cantidad" min="1" max="10">  Solo admite números entre min y max
+Fecha                     <input type="date" name="fecha">                   Permite elegir una fecha
+Teléfono                  <input type="tel" name="telefono">                 En el móvil muestra el teclado numérico
+Área de texto             <textarea name="mensaje" rows="5"></textarea>      Texto largo de varias líneas
+Lista desplegable         <select name="asunto"> con <option value="...">    Elegir una opción de una lista
+Botones de opción         <input type="radio" name="envio" value="tienda">   Elegir una sola opción del grupo
+Casilla                   <input type="checkbox" name="boletin" value="si">  Marcar una opción; si no se marca, no se envía
+Oculto                    <input type="hidden" name="origen" value="web">    Datos que viajan sin mostrarse
+Botón de envío            <button type="submit">Enviar</button>              Envía el formulario
+Botón de borrado          <button type="reset">Borrar</button>               Devuelve los campos a sus valores iniciales

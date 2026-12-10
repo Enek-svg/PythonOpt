@@ -76,6 +76,51 @@
             </tr>
         </thead>
     </table>
+
+    <h2>Contacto</h2>
+    <p>Escribenos y te respondemos en menos de 24 horas.</p>
+
+    <form action="contacto.php" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+        <br>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="email" placeholder="nombre@gmail.com">
+        <br>
+
+        <label for="telefono">Teléfono (opcional):</label>
+        <input type="tel" id="telefono" name="telefono">
+        <br>
+
+        <label for="asunto">Asunto:</label>
+        <select id="asunto" name="asunto">
+            <option value="producto" selected>Información sobre un producto</option>
+            <option value="otro">Otro</option>
+        </select>
+        <br>
+
+        <fieldset>
+            <legend>¿Cómo prefieres que te respondamos?</legend>
+            <input type="radio" id="respuesta_correo" name="respuesta" value="correo" checked>
+            <label for="respuesta_correo">Por correo</label>
+
+            <input type="radio" id="respuesta_telefono" name="respuesta" value="telefono">
+            <label for="respuesta_telefono">Por teléfono</label>
+        </fieldset>
+
+        <label for="mensaje">Mensaje:</label>
+        <br>
+        <textarea id="mensaje" name="mensaje" rows="6" cols="50"></textarea>
+        <br>
+
+        <input type="checkbox" id="privacidad" name="privacidad" value="aceptado">
+        <label for="privacidad">He leído y acepto la política de privacidad</label>
+        <br>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Borrar</button>
+    </form>
     </article>
     </main>
 
