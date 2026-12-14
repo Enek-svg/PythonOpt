@@ -75,6 +75,9 @@ FORMULARIOS
     <input type="text" id="nombre" name="nombre">  Campo de texto
     <input type="email" id="correo" name="email" placeholder="nombre@correo.com">  Campo de correo
     <input type="password" placeholder="Contraseña">  Campo que oculta la contraseña
+    <!-- Ejemplo de contraseña con etiqueta -->
+    <label for="clave">Contraseña:</label>
+    <input type="password" id="clave" name="clave" minlength="8" required>
     <input type="number" min="0" max="100">      Campo de números con límites
     <input type="tel" id="telefono" name="telefono">  Campo para escribir un teléfono
     <input type="checkbox"> Opción              Casilla para marcar o desmarcar
@@ -111,3 +114,52 @@ Casilla                   <input type="checkbox" name="boletin" value="si">  Mar
 Oculto                    <input type="hidden" name="origen" value="web">    Datos que viajan sin mostrarse
 Botón de envío            <button type="submit">Enviar</button>              Envía el formulario
 Botón de borrado          <button type="reset">Borrar</button>               Devuelve los campos a sus valores iniciales
+
+EJEMPLOS DE CÓMO PONER LOS CAMPOS
+
+<form action="guardar.php" method="post">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Ana García" required>
+
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" placeholder="ana@gmail.com" required>
+
+    <label for="clave">Contraseña:</label>
+    <input type="password" id="clave" name="clave" placeholder="Mínimo 8 caracteres" minlength="8" required>
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad" name="cantidad" min="1" max="10" value="1">
+
+    <label for="fecha">Fecha:</label>
+    <input type="date" id="fecha" name="fecha">
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono" placeholder="612345678">
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje"></textarea>
+
+    <label for="asunto">Asunto:</label>
+    <select id="asunto" name="asunto">
+        <option value="">Selecciona una opción</option>
+        <option value="consulta">Consulta</option>
+        <option value="pedido">Pedido</option>
+    </select>
+
+    <fieldset>
+        <legend>Forma de envío:</legend>
+        <input type="radio" id="tienda" name="envio" value="tienda" checked>
+        <label for="tienda">Recoger en tienda</label>
+
+        <input type="radio" id="domicilio" name="envio" value="domicilio">
+        <label for="domicilio">Enviar a domicilio</label>
+    </fieldset>
+
+    <input type="checkbox" id="boletin" name="boletin" value="si">
+    <label for="boletin">Quiero recibir el boletín</label>
+
+    <input type="hidden" name="origen" value="web">
+
+    <button type="submit">Enviar</button>
+    <button type="reset">Borrar</button>
+</form>
