@@ -22,14 +22,14 @@
     
     <p><i>Somos una empresa de Bizkaia que da una segunda vida a ordenadores de empresas y particulares.</i> Revisamos cada equipo, cambiamos <br>las piezas gastadas y lo vendemos con <mark>dos años de garantía</mark>.</p>
 
-    <h3>Por qué elegir un equipo reacondicionado</h3>
+    <h2>Por qué elegir un equipo reacondicionado</h2>
     <ul>
         <li> Cuesta hasta un 40% menos que uno nuevo.</li>
         <li> Evita residuos electrónicos y emisiones de Co<sub>2</sub></li>
         <li> Pasa una revisión completa de 30 puntos.</li>
     </ul>
 
-    <h3>Cómo comprar</h3>
+    <h2>Cómo comprar</h2>
     <ol>
         <li> Elige tu equipo en la tienda.</li>
         <li> Regístrate o inicia sesión.</li>
@@ -80,29 +80,29 @@
     <h2>Contacto</h2>
     <p>Escribenos y te respondemos en menos de 24 horas.</p>
 
-    <form action="contacto.php" method="post">
+    <form action="contacto.html" method="get">
         <label for="nombre">Nombre:</label>
-        <input type="text" id="nombre" name="nombre">
+        <input type="text" id="nombre" name="nombre" minlength="2" maxlength="50" required>
         <br>
 
         <label for="correo">Correo electrónico:</label>
-        <input type="email" id="correo" name="email" placeholder="nombre@gmail.com">
+        <input type="email" id="correo" name="email" placeholder="nombre@correo.com" required>
         <br>
 
         <label for="telefono">Teléfono (opcional):</label>
-        <input type="tel" id="telefono" name="telefono">
+        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" inputmode="numeric">
         <br>
 
         <label for="asunto">Asunto:</label>
         <select id="asunto" name="asunto">
-            <option value="producto" selected>Información sobre un producto</option>
+            <option value="informacion" selected>Información</option>
             <option value="otro">Otro</option>
         </select>
         <br>
 
         <fieldset>
             <legend>¿Cómo prefieres que te respondamos?</legend>
-            <input type="radio" id="respuesta_correo" name="respuesta" value="correo" checked>
+            <input type="radio" id="respuesta_correo" name="respuesta" value="email" checked>
             <label for="respuesta_correo">Por correo</label>
 
             <input type="radio" id="respuesta_telefono" name="respuesta" value="telefono">
@@ -111,10 +111,10 @@
 
         <label for="mensaje">Mensaje:</label>
         <br>
-        <textarea id="mensaje" name="mensaje" rows="6" cols="50"></textarea>
+        <textarea id="mensaje" name="mensaje" rows="6" cols="50" maxlength="500" required></textarea>
         <br>
 
-        <input type="checkbox" id="privacidad" name="privacidad" value="aceptado">
+        <input type="checkbox" id="privacidad" name="privacidad" value="acepto" required>
         <label for="privacidad">He leído y acepto la política de privacidad</label>
         <br>
 

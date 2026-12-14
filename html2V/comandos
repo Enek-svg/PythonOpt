@@ -115,6 +115,15 @@ Oculto                    <input type="hidden" name="origen" value="web">    Dat
 Botón de envío            <button type="submit">Enviar</button>              Envía el formulario
 Botón de borrado          <button type="reset">Borrar</button>               Devuelve los campos a sus valores iniciales
 
+ATRIBUTOS DE VALIDACIÓN
+required                      Campo obligatorio
+placeholder="Texto"           Texto de ejemplo que aparece en gris dentro de la casilla mientras está vacía.
+                              Desaparece en cuanto el usuario empieza a escribir.
+minlength="8" / maxlength="30" Número mínimo / máximo de caracteres
+min="1" / max="10"            Valor mínimo / máximo (números y fechas)
+type="email"                  Que tenga forma de correo
+pattern="[0-9]{9}"            Que cumpla un patrón (aquí, exactamente 9 cifras)
+
 EJEMPLOS DE CÓMO PONER LOS CAMPOS
 
 <form action="guardar.php" method="post">
