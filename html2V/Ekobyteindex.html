@@ -76,51 +76,6 @@
             </tr>
         </thead>
     </table>
-
-    <h2>Contacto</h2>
-    <p>Escribenos y te respondemos en menos de 24 horas.</p>
-
-    <form action="contacto.html" method="get">
-        <label for="nombre">Nombre:</label>
-        <input type="text" id="nombre" name="nombre" minlength="2" maxlength="50" required>
-        <br>
-
-        <label for="correo">Correo electrónico:</label>
-        <input type="email" id="correo" name="email" placeholder="nombre@correo.com" required>
-        <br>
-
-        <label for="telefono">Teléfono (opcional):</label>
-        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" inputmode="numeric">
-        <br>
-
-        <label for="asunto">Asunto:</label>
-        <select id="asunto" name="asunto">
-            <option value="informacion" selected>Información</option>
-            <option value="otro">Otro</option>
-        </select>
-        <br>
-
-        <fieldset>
-            <legend>¿Cómo prefieres que te respondamos?</legend>
-            <input type="radio" id="respuesta_correo" name="respuesta" value="email" checked>
-            <label for="respuesta_correo">Por correo</label>
-
-            <input type="radio" id="respuesta_telefono" name="respuesta" value="telefono">
-            <label for="respuesta_telefono">Por teléfono</label>
-        </fieldset>
-
-        <label for="mensaje">Mensaje:</label>
-        <br>
-        <textarea id="mensaje" name="mensaje" rows="6" cols="50" maxlength="500" required></textarea>
-        <br>
-
-        <input type="checkbox" id="privacidad" name="privacidad" value="acepto" required>
-        <label for="privacidad">He leído y acepto la política de privacidad</label>
-        <br>
-
-        <button type="submit">Enviar</button>
-        <button type="reset">Borrar</button>
-    </form>
     </article>
     </main>
 
