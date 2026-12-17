@@ -1,0 +1,54 @@
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #263238;
+    background-color: #eef3f6;
+}
+
+h1, h2 { 
+    color: #2e7d32;
+}
+
+h1 { 
+    font-size: 2rem;
+}
+
+/* cabezera y logo */
+header {
+    background-color: #e8f5e9;
+    border-bottom: 3px solid #2e7d32;
+}
+
+/* Enlaces */
+a {
+    color: #2e7d32;
+}
+/* Enlaces cuando pasas el raton por encima */
+a:hover {
+    color: #1b5e20;
+    text-decoration: none;
+}
+/* Son las | */
+nav { 
+    color:#81c784;
+}
+
+footer{ 
+    background-color: #2e7d32;
+    color:#e8f5e9;
+    font-size:0.9rem;
+    text-align: center;
+}
+/* Pie de pagina */
+footer a {
+    color: #fff;
+}
+
+footer a:hover {
+    color: #a5d6a7;
+}
+/* Lo subrayado */
+mark {
+    background-color:#c8e6c9;
+}
